@@ -1,0 +1,71 @@
+body{
+    background-color: black;
+}
+
+.main{
+    background-color: aqua;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+}
+
+.wkap{
+    background-color: black;
+    color: white;
+    width: 150px;
+    height: 35px;
+    border-radius: 10px;
+    border: none;
+}
+
+.wera{
+    height: 25px;
+    width: 200px;
+    margin-right: 20px;
+}
+
+.wkap:hover{
+    cursor: pointer;
+    background-color: orangered;
+}
+
+.naxva{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 2px;
+}
+
+.delete{
+    background-color: orange;
+    margin-left: 22px;
+        color: white;
+    width: 150px;
+    height: 35px;
+    border-radius: 10px;
+    border: none;
+}
+
+.delete:hover{
+    cursor: pointer;
+    background-color: red;
+}
+
+.axalitaski{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin: 8px 0;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.completed{
+    text-decoration: line-through;
+    opacity: 0.4;
+}
